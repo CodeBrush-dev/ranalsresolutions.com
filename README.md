@@ -1,0 +1,2 @@
+# ranalsresolutions.com
+ranalsresolutions.com
